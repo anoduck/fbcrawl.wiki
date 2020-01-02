@@ -1,0 +1,3 @@
+## Revisions made by FalseChord
+
+Not all forks of fbcrawl follow the same philosophy and developmental blue print created in the master repository. The fork of FalseChord is one of them. Instead of following the format incorporating scrapy for use in scraping, the repo admin has decided to use selenium instead. Which makes this repository not very much different than UFS. What are the advantages of this, I am unsure of. But, it appears to fly in the face of the original intent of the founding developer who chose to do otherwise.
